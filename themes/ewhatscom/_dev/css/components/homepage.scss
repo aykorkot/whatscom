@@ -1,0 +1,80 @@
+#index {
+    #wrapper {
+        padding: 0;
+    }
+}
+
+.banner-video {
+	width: 100vw;
+	position: relative;
+	margin-left: -50vw;
+	left: 50%;
+    margin-bottom: 50px;
+    @include media-breakpoint-down(sm) {
+        margin-bottom: 20px;
+    }
+	h2 {
+		font-weight: 600;
+		color: white;
+		text-transform: uppercase;
+		font-size: 45px;
+		margin: 0 0 20px;
+		line-height: 50px;
+	}
+	.btn {
+		font-size: 20px;
+		padding: 18px 35px;
+	}
+	video {
+		width: 100%;
+		height: calc(100vh - 138px);
+		object-fit: cover;
+		object-position: center;
+	}
+}
+.banner-video-intro {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	padding: 0 40px 60px;
+	max-width: 650px;
+}
+@media only screen and (max-width: 992px) {
+	.banner-video {
+		h2 {
+			font-size: 30px;
+			margin: 0 0 20px;
+			line-height: 35px;
+		}
+		.btn {
+			font-size: 16px;
+			padding: 10px 35px;
+		}
+		video {
+			height: calc(100vh - 113px);
+		}
+	}
+	.banner-video-intro {
+		padding: 0 20px 40px;
+		max-width: 450px;
+	}
+}
+@media only screen and (max-width: 768px) {
+	.banner-video {
+		video {
+			height: calc(100vh - 96px);
+		}
+	}
+}
+@media only screen and (max-width: 540px) {
+	.banner-video {
+		h2 {
+			font-size: 25px;
+			line-height: 25px;
+		}
+		.btn {
+			font-size: 14px;
+			padding: 8px 25px;
+		}
+	}
+}

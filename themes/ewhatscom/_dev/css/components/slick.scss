@@ -1,0 +1,128 @@
+// ========================================= //
+// Slick
+// ========================================= //
+
+.slick {
+    &-initialized {
+        .slick {
+            &-slide {
+                display: block;
+            }
+        }
+    }
+    &-slider {
+        position: relative;
+        display: block;
+        box-sizing: border-box;
+        user-select: none;
+        touch-action: pan-y;
+        -webkit-tap-highlight-color: transparent;
+    }
+    &-list {
+        position: relative;
+        display: block;
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        transform: translate3d(0, 0, 0);
+    }
+    &-track {
+        position: relative;
+        top: 0;
+        left: 0;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        transform: translate3d(0, 0, 0);
+    }
+    &-slide {
+        display: none;
+        float: left;
+        height: 100%;
+        min-height: rem(1);
+    }
+    &-arrow {
+        font-size: 0;
+        line-height: 0;
+        position: absolute;
+        top: 50%;
+        display: block;
+        padding: 0;
+        translate: 0 -50%;
+        cursor: pointer;
+        color: var(--black);
+        width: 35px;
+        height: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 0;
+        border-radius: 50%;
+        outline: none !important;
+        background: var(--blue);
+        z-index: 1;
+        transition: var(--bezier);
+        &[aria-disabled="true"] {
+            opacity: 0.3;
+            pointer-events: none;
+        }
+        &:before {
+            position: absolute;
+            top: 17px;
+            left: 12px;
+            margin: auto;
+            z-index: 999;
+            color: var(--white);
+            font-size: 23px;
+            font-family: monospace;
+            font-weight: 600;
+        }
+    }
+    &-prev {
+        left: 0;
+        &:before {
+            content: '<'
+        }
+    }
+    &-next {
+        right: 0;
+        &:before {
+            content: '>'
+        }
+    }
+    &-dots {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: rem(10);
+        position: absolute;
+        bottom: 0;
+        margin: 0;
+        padding: 0;
+        @include media-breakpoint-up(lg) {
+            gap: rem(12);
+            padding-top: rem(40);
+        }
+        li {
+            display: flex;
+            button {
+                background-color: var(--blue);
+                height: 12px;
+                width: 12px;
+                font-size: 0;
+                border-radius: 50%;
+                font-size: 0;
+                border: 0;
+                outline: none;
+                cursor: pointer;
+                overflow: hidden;
+            }
+            &.slick-active {
+                button {
+                    background-color: var(--black);
+                }
+            }
+        }
+    }
+}

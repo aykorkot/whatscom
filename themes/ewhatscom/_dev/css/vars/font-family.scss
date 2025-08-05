@@ -1,0 +1,122 @@
+// ========================================= //
+// Font family
+// ========================================= //
+
+$fontPath: '../fonts';
+
+// Tenez
+@font-face {
+    font-family: 'Tenez Test';
+    src: url('#{$fontPath}/tenez/Tenez-Regular.woff2') format('woff2'),
+    url('#{$fontPath}/tenez/Tenez-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Tenez Test';
+    src: url('#{$fontPath}/tenez/Tenez-Light.woff2') format('woff2'),
+    url('#{$fontPath}/tenez/Tenez-Light.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Tenez Test';
+    src: url('#{$fontPath}/tenez/Tenez-Bold.woff2') format('woff2'),
+    url('#{$fontPath}/tenez/Tenez-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+// Roboto
+@font-face {
+    font-family: 'Roboto';
+    src: url('#{$fontPath}/roboto/Roboto-Light.woff2') format('woff2'),
+    url('#{$fontPath}/roboto/Roboto-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('#{$fontPath}/roboto/Roboto-Bold.woff2') format('woff2'),
+    url('#{$fontPath}/roboto/Roboto-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('#{$fontPath}/roboto/Roboto-Medium.woff2') format('woff2'),
+    url('#{$fontPath}/roboto/Roboto-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('#{$fontPath}/roboto/Roboto-Regular.woff2') format('woff2'),
+    url('#{$fontPath}/roboto/Roboto-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('#{$fontPath}/poppins/Poppins-Light.woff2') format('woff2'),
+    url('#{$fontPath}/poppins/Poppins-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('#{$fontPath}/poppins/Poppins-Regular.woff2') format('woff2'),
+    url('#{$fontPath}/poppins/Poppins-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('#{$fontPath}/poppins/Poppins-Medium.woff2') format('woff2'),
+    url('#{$fontPath}/poppins/Poppins-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('#{$fontPath}/poppins/Poppins-SemiBold.woff2') format('woff2'),
+    url('#{$fontPath}/poppins/Poppins-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('#{$fontPath}/poppins/Poppins-Bold.woff2') format('woff2'),
+    url('#{$fontPath}/poppins/Poppins-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+
+
+
+

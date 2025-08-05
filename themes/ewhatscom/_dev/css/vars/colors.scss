@@ -1,0 +1,43 @@
+// ========================================= //
+// Colors
+// ========================================= //
+
+:root {
+
+    --black : #000000;
+    --black-rgb : 0, 0, 0;
+
+    --white : #ffffff;
+    --white-rgb : 255, 255, 255;
+
+    --gray : #F3F3F3;
+    --gray-1 : #D1D1D1;
+    --gray-2 : #CBCBCB;
+    --gray-3 : #707070;
+    --gray-4 : #959595;
+    --gray-5 : #A49E9E;
+    --gray-6 : #cac3bd;
+    --gray-7                       : #cccccc;
+    --gray-8                       : #DEDEDE;
+
+    --blue: #0478be;
+    --lightBlue: #0084d30f;
+    --darkBlue: #00588e;
+    --darkBlue-2: #005080;
+
+    --beige : #B88A56;
+    --beige-1 : #ecc190;
+    --beige-2 : #E3E0DB;
+
+    --red : #ce2325;
+
+    --green       : #38B272;
+
+
+
+    --body-background-color: var(--white);
+    --body-color: var(--black);
+    --selection-background-color: var(--black);
+    --selection-color: var(--white);
+
+}

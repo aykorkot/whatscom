@@ -1,0 +1,99 @@
+// ========================================= //
+// Popular Categories
+// ========================================= //
+
+.popular-categories {
+    &__wrapper {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        @include media-breakpoint-up(sm) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @include media-breakpoint-up(lg) {
+            grid-template-columns: repeat(4, 1fr) !important;
+        }
+    }
+    .c-title {
+        padding-inline: rem(20);
+    }
+}
+
+.category__card {
+    border: rem(1) solid var(--white);
+    text-align: center;
+    &:hover {
+        .category__card--inner {
+            opacity: 1;
+            visibility: visible;
+            img {
+                scale: 1.05;
+            }
+        }
+    }
+    a {
+        position: relative;
+        display: block;
+        overflow: hidden;
+        width: 100%;
+        height: 100%;
+    }
+    iframe, video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    &--inner {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;    
+        transition: var(--bezier);
+        isolation: isolate;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: rem(20);
+        opacity: 0;
+        visibility: hidden;
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -2;
+            transition: var(--bezier);
+        }
+        &:after {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            background-color: var(--beige);
+            opacity: 0.4;
+        }
+    }
+    &--title {
+        font-family: var(--Tenez);
+        text-transform: uppercase;
+        text-align: center;
+        color: var(--white);
+        margin-top: rem(80);
+        @include media-breakpoint-up(lg) {
+            font-size: rem(46);
+            line-height: rem(49);
+        }
+    }
+}

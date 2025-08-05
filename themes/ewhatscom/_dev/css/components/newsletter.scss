@@ -1,0 +1,44 @@
+// ========================================= //
+// Newsletter
+// ========================================= //
+
+.block_newsletter {
+    width: 100%;
+    @include media-breakpoint-up(lg) {
+        width: rem(434);
+    }
+
+    &--title {
+        font-family: var(--Poppins);
+        color: var(--blue);
+        font-weight: 700;
+        font-size: 16px;
+        line-height: rem(26);
+        text-transform: uppercase;
+        margin-bottom: rem(5);
+    }
+
+    &--description {
+        margin-bottom: rem(20);
+    }
+
+    .field {
+        position: relative;
+        width: 100%;
+        display: flex;
+    }
+
+    .input-wrapper {
+        flex: 1;
+    }
+
+    .btn {
+        padding: rem(10) rem(36);
+        border-left: 0 !important;
+    }
+
+    form {
+        width: 100% !important;
+    }
+
+}
